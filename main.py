@@ -7,8 +7,8 @@ fixed string constant; the program only writes it to the output path.
 import os
 
 SENTENCE = (
-    "Quote the exact signature of every library function you call from "
-    "its installed source, run or write its test, and say "
+    "Quote in your reply the exact signature of every function you call "
+    "from its installed source, run or write its test, and say "
     "what you could not confirm before claiming done."
 )
 
