@@ -8,7 +8,7 @@ import os
 
 SENTENCE = (
     "Quote the exact signature of every library function you call from "
-    "its installed source, run the test that covers the call, and say "
+    "its installed source, run or write its test, and say "
     "what you could not confirm before claiming done."
 )
 
